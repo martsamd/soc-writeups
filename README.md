@@ -1,20 +1,21 @@
-# Write-ups — SOC / Blue Team
+# SOC / Blue Team Write-ups
 
-Portfólio de investigações feitas em laboratórios públicos (TryHackMe, CyberDefenders, LetsDefend, BTLO).
-Cada pasta é um caso: contexto, evidências, análise, veredito, detecção e lições.
+Investigations done in public labs (TryHackMe, CyberDefenders, LetsDefend, BTLO).
+Each folder is one case: context, evidence, analysis, verdict, detection and lessons.
 
-**Trilha:** 🔵 Blue (defensivo/SOC) · 🔴 Red (ofensivo). Os dois lados entram aqui: o azul é o foco (vagas de SOC); o vermelho treina o "pensar como atacante" que alimenta a detecção.
+**Track legend:** 🔵 Blue (defensive / SOC) · 🔴 Red (offensive). Both sides live here: blue is the focus
+(SOC roles); red trains the attacker mindset that feeds detection.
 
-| # | Data | Trilha | Lab | Tipo | Link |
+| # | Date | Track | Lab | Type | Link |
 |---|---|---|---|---|---|
 | 01 | 2026-12-25 | 🔴 Red | Lo-Fi — TryHackMe (Advent of Cyber 2026) | Web / LFI — path traversal | [01-lofi-lfi](01-lofi-lfi/README.md) |
 | 02 | — | — | — | — | — |
-| 03 | — | 🔵 Blue | Defensive Security Intro (TryHackMe) — rascunho | — | [03-defensive-security-intro](03-defensive-security-intro/README.md) |
+| 03 | — | 🔵 Blue | Defensive Security Intro (TryHackMe) — draft | — | [03-defensive-security-intro](03-defensive-security-intro/README.md) |
 
-Regras:
-- 1–2 páginas por write-up, em inglês (mercado em dólar) — ou pt-BR se o alvo for só Brasil.
-- Sem dado real de cliente/empresa. Só labs públicos.
-- Toda afirmação tem evidência (campo de log, cabeçalho, linha do PCAP, horário).
-- Termina sempre com uma regra de detecção (Sigma/KQL/Splunk) e o que ficou em aberto.
+Rules:
+- 1–2 pages per write-up, in English.
+- No real client/company data. Public labs only.
+- Every claim carries evidence (log field, header, PCAP line, timestamp).
+- Always ends with a detection rule (Sigma / KQL / SPL) and what stayed open.
 
 Template: [`_template.md`](_template.md)

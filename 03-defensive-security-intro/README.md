@@ -1,6 +1,6 @@
 # Defensive Security Intro (TryHackMe) — 🔵 Blue team
 
-**Status:** stub — room https://tryhackme.com/room/defensivesecurityintro (concluída; falta o write-up)
+**Status:** stub — room https://tryhackme.com/room/defensivesecurityintro (completed; write-up pending)
 **Track:** Blue team (defensive) · **Difficulty:** Easy · **Category:** SOC intro / alert triage
 
 What I did in the room:

@@ -1,30 +1,30 @@
-# <Lab / Alerta> — <título curto do caso>
+# <Lab / Alert> — <short case title>
 
-**Data:** AAAA-MM-DD · **Plataforma:** TryHackMe / CyberDefenders / LetsDefend / BTLO · **Dificuldade:** Easy
-**Categoria:** Phishing / PCAP / Logs / Memória / Web · **MITRE ATT&CK:** (técnicas)
+**Date:** YYYY-MM-DD · **Platform:** TryHackMe / CyberDefenders / LetsDefend / BTLO · **Difficulty:** Easy
+**Track:** 🔵 Blue / 🔴 Red · **Category:** Phishing / PCAP / Logs / Memory / Web · **MITRE ATT&CK:** (techniques)
 
-## 1. Contexto
-O que era o alerta/cenário, quem é o alvo, o que foi entregue de evidência (arquivos, logs, PCAP).
+## 1. Context
+What the alert/scenario was, who the target is, what evidence was handed over (files, logs, PCAP).
 
-## 2. Evidências
+## 2. Evidence
 
-| Campo | Valor | Leitura |
+| Field | Value | Reading |
 |---|---|---|
 | | | |
 
-## 3. Hipótese
-O que eu esperava encontrar antes de olhar os dados.
+## 3. Hypothesis
+What I expected to find before looking at the data.
 
-## 4. Análise (passo a passo, com ferramenta e horário)
+## 4. Analysis (step by step, with tool and timestamp)
 1.
 2.
 3.
 
-## 5. Veredito
-True positive / False positive · Severidade · Escopo (quantos usuários/máquinas) · O que foi comprometido.
+## 5. Verdict
+True positive / False positive · Severity · Scope (how many users/hosts) · What was compromised.
 
-## 6. Detecção
-Regra (Sigma / KQL / SPL) que pegaria isso; o que o ambiente já tinha e falhou.
+## 6. Detection
+Rule (Sigma / KQL / SPL) that would catch this; what the environment already had and missed.
 
-## 7. Lições
-O que eu faria diferente; o que ficou em aberto; próximo passo.
+## 7. Lessons
+What I would do differently; what stayed open; next step.

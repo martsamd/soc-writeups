@@ -1,7 +1,7 @@
 # Lo-Fi — Local File Inclusion (path traversal) to the flag
 
 **Date:** 2026-12-25 · **Platform:** TryHackMe (Advent of Cyber 2026) · **Room:** https://tryhackme.com/room/lofi
-**Difficulty:** Easy · **Category:** Web — Local File Inclusion (LFI) / Path Traversal
+**Track:** Red team (offensive) — web exploitation · **Difficulty:** Easy · **Category:** Web — Local File Inclusion (LFI) / Path Traversal
 **Target:** `10.65.183.176` (lab only)
 
 ## 1. Context
